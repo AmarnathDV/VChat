@@ -15,3 +15,6 @@ target_include_directories(VChat PRIVATE include)
 # Test executable
 add_executable(run_tests tests/test_main.cpp ${SOURCES})
 target_include_directories(run_tests PRIVATE include)
+
+# Copy AI responses file to binary directory
+file(COPY "${CMAKE_SOURCE_DIR}/ai_responses.txt" DESTINATION "${CMAKE_BINARY_DIR}")

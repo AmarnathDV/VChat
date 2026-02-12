@@ -2,6 +2,7 @@
 #define AI_CHATBOT_H
 
 #include <string>
+#include <vector>
 
 class AIChatbot {
 public:
@@ -10,8 +11,16 @@ public:
     std::string getName() const;
 
 private:
+    struct ResponseRule {
+        std::vector<std::string> keywords;
+        std::string response;
+    };
+
     std::string name;
-    // In a real implementation, we would store API keys or model paths here.
+    std::vector<ResponseRule> rules;
+
+    void loadRules();
+    std::string toLower(const std::string& input) const;
 };
 
 #endif // AI_CHATBOT_H
