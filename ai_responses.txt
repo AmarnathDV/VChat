@@ -1,0 +1,9 @@
+hello,hi,hey,hi there,hello there|Hello! I am your AI Assistant. How can I help you today?
+how are you,how is it going,status|I'm just a computer program, but I'm functioning perfectly! How about you?
+weather,rain,sun,sunny,forecast|I can't check the live weather yet, but it's always sunny in the digital world!
+help,assist,support|I can chat with you, tell you jokes, or help you navigate this app.
+joke,funny,laugh|Why do programmers prefer dark mode? Because light attracts bugs!
+bye,goodbye,later,exit|Goodbye! Have a great day!
+who are you,what is your name,your name,identity|I am the VChat AI Assistant, here to help you.
+time,clock,what time is it|I don't have a watch, but you can check your system clock!
+vchat,app,program|VChat is a simple and secure messaging application.
